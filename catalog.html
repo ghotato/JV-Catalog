@@ -199,7 +199,7 @@ p.lead { font-weight: 600; font-size: 15px; color: var(--body); line-height: 1.5
     tree.tree.forEach(function(e) { files[e.path] = true; });
     var jsons = tree.tree.filter(function(e) {
       return e.path.startsWith("mods/") && e.path.split("/").length === 3
-        && e.path.endsWith(".json") && e.path.split("/")[1] !== "jvplus";
+        && e.path.endsWith(".json");
     }).map(function(e) { return e.path; });
     var box = document.querySelector(".mods");
     box.innerHTML = "";
