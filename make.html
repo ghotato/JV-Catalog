@@ -163,11 +163,11 @@ p.lead { font-weight: 600; font-size: 15px; color: var(--body); line-height: 1.5
         <p>drop the pck into the game's mods folder and play with mods from the
           manager. your <b>tag</b> shows on the lobbies you host.</p></div>
       <div class="step"><div class="n">4</div><b>submit it</b>
-        <p>open a pull request against ghotato/JV-Catalog that adds your
-          <b>&lt;id&gt;.pck</b> to the repo's <b>mods/</b> folder and your
-          entry to <b>catalog.json</b>, together. mods are only ever
-          downloaded from this repo, so what gets reviewed is exactly what
-          players get.</p></div>
+        <p>all in your browser, no git needed:
+          <a href="https://github.com/ghotato/JV-Catalog/upload/main/mods" style="color:var(--court);font-weight:800">upload your files here</a>,
+          your <b>&lt;id&gt;.pck</b> plus an icon png if you made one, then
+          <a href="https://github.com/ghotato/JV-Catalog/edit/main/catalog.json" style="color:var(--court);font-weight:800">add your entry</a>.
+          click propose on each and it comes to us for review.</p></div>
     </div>
   </section>
 
@@ -185,7 +185,7 @@ p.lead { font-weight: 600; font-size: 15px; color: var(--body); line-height: 1.5
 &nbsp;&nbsp;"url": "https://.../your-mod-id.pck",<br>
 &nbsp;&nbsp;"icon": "https://.../icon.png"<br>
 }</p>
-      <p style="margin-top:10px">once merged, every JV+ manager lists your mod with a toggle, and your
+      <p style="margin-top:10px">once approved, every JV+ manager lists your mod with a toggle, and your
         tag shows on lobby rows for players who do not even have it installed.
         <b>icon</b> is optional; without it the manager shows your initials on a
         colored tile.</p>
