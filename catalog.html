@@ -94,6 +94,8 @@ p.lead { font-weight: 600; font-size: 15px; color: var(--body); line-height: 1.5
 .mod h3 { font-weight: 900; font-size: 18px; }
 .meta { font-weight: 700; font-size: 12px; color: var(--sub); margin-top: 1px; }
 .desc { font-weight: 600; font-size: 13px; color: var(--body); margin-top: 5px; line-height: 1.35; }</style>
+<script>document.documentElement.dataset.theme =
+    localStorage.getItem('jvplus-theme') === 'dark' ? 'dark' : '';</script>
 </head>
 <body>
 <div class="wrap">
@@ -112,6 +114,7 @@ p.lead { font-weight: 600; font-size: 15px; color: var(--body); line-height: 1.5
     <a href="catalog.html" class="on-catalog current">catalog</a>
     <a href="how.html" class="on-how">how to use</a>
     <a href="make.html" class="on-make">make a mod</a>
+    <a href="submit.html" class="on-submit">submit</a>
   </nav>
     <div class="mods">
     <div class="mod">
@@ -173,11 +176,19 @@ p.lead { font-weight: 600; font-size: 15px; color: var(--body); line-height: 1.5
     mb.classList.toggle('open');
     mb.setAttribute('aria-expanded', mb.classList.contains('open'));
   });
-  function t() {
-    const b = document.documentElement.dataset.theme === 'dark';
-    document.documentElement.dataset.theme = b ? '' : 'dark';
-    document.querySelector('.theme').textContent = b ? 'dark mode' : 'light mode';
-  }
+  (function() {
+    var d = document.documentElement;
+    function apply(on) {
+      d.dataset.theme = on ? 'dark' : '';
+      document.querySelector('.theme').textContent = on ? 'light mode' : 'dark mode';
+    }
+    apply(localStorage.getItem('jvplus-theme') === 'dark');
+    window.t = function() {
+      var on = d.dataset.theme !== 'dark';
+      localStorage.setItem('jvplus-theme', on ? 'dark' : 'light');
+      apply(on);
+    };
+  })();
 </script>
 </body>
 </html>

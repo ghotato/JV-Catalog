@@ -96,6 +96,8 @@ p.lead { font-weight: 600; font-size: 15px; color: var(--body); line-height: 1.5
 [data-theme="dark"] .disclaimer h3 { color: #ff8177; }
 [data-theme="dark"] .soon { background: #1d3327; }
 [data-theme="dark"] .hero img { background: #f4f0e6; }</style>
+<script>document.documentElement.dataset.theme =
+    localStorage.getItem('jvplus-theme') === 'dark' ? 'dark' : '';</script>
 </head>
 <body>
 <div class="wrap">
@@ -163,32 +165,12 @@ p.lead { font-weight: 600; font-size: 15px; color: var(--body); line-height: 1.5
         <p>drop the pck into the game's mods folder and play with mods from the
           manager. your <b>tag</b> shows on the lobbies you host.</p></div>
       <div class="step"><div class="n">4</div><b>submit it</b>
-        <p>one drag, one click:
-          <a href="https://github.com/ghotato/JV-Catalog/upload/main/mods" style="color:var(--court);font-weight:800">open the mods folder</a>
-          and drop in your <b>&lt;id&gt;.pck</b>, your <b>&lt;id&gt;.json</b>, and an
-          <b>&lt;id&gt;.png</b> if you made an icon, all at once. hit propose
-          changes and it comes to us for review. no git, no second page.</p></div>
+        <p>one drag, one click, no git:
+          <a href="submit.html" style="color:var(--court);font-weight:800">the submit page</a>
+          has the details.</p></div>
     </div>
   </section>
 
-  <section>
-    <h2>the catalog entry <span class="chip">SUBMIT</span></h2>
-    <div class="card">
-      <p style="font-family:monospace;font-size:12.5px;line-height:1.7;background:var(--hover);border-radius:8px;padding:12px 14px">
-{<br>
-&nbsp;&nbsp;"kind": "addon",<br>
-&nbsp;&nbsp;"name": "Your Mod",<br>
-&nbsp;&nbsp;"version": "1.0.0",<br>
-&nbsp;&nbsp;"author": "your-name",<br>
-&nbsp;&nbsp;"description": "one line on what it does"<br>
-}</p>
-      <p style="margin-top:10px">this is the <b>&lt;id&gt;.json</b> from step 4. everything else is by
-        filename: the pck and the icon carry your mod id, so the json never
-        needs a url in it. once approved, every JV+ manager lists your mod
-        with a toggle, and your tag shows on lobby rows for players who do
-        not even have it installed.</p>
-    </div>
-  </section>
 
   <div class="footnote">JV+ · a fan project, not affiliated with just volleyball<br>
     mods are used at your own risk</div>
@@ -200,11 +182,19 @@ p.lead { font-weight: 600; font-size: 15px; color: var(--body); line-height: 1.5
     mb.classList.toggle('open');
     mb.setAttribute('aria-expanded', mb.classList.contains('open'));
   });
-  function t() {
-    const b = document.documentElement.dataset.theme === 'dark';
-    document.documentElement.dataset.theme = b ? '' : 'dark';
-    document.querySelector('.theme').textContent = b ? 'dark mode' : 'light mode';
-  }
+  (function() {
+    var d = document.documentElement;
+    function apply(on) {
+      d.dataset.theme = on ? 'dark' : '';
+      document.querySelector('.theme').textContent = on ? 'light mode' : 'dark mode';
+    }
+    apply(localStorage.getItem('jvplus-theme') === 'dark');
+    window.t = function() {
+      var on = d.dataset.theme !== 'dark';
+      localStorage.setItem('jvplus-theme', on ? 'dark' : 'light');
+      apply(on);
+    };
+  })();
 </script>
 </body>
 </html>
