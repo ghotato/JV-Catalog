@@ -163,12 +163,11 @@ p.lead { font-weight: 600; font-size: 15px; color: var(--body); line-height: 1.5
         <p>drop the pck into the game's mods folder and play with mods from the
           manager. your <b>tag</b> shows on the lobbies you host.</p></div>
       <div class="step"><div class="n">4</div><b>submit it</b>
-        <p>all in your browser, no git needed:
-          <a href="https://github.com/ghotato/JV-Catalog/upload/main/mods" style="color:var(--court);font-weight:800">upload your files here</a>,
-          your <b>&lt;id&gt;.pck</b> plus an icon png if you made one (icons go in the
-          <a href="https://github.com/ghotato/JV-Catalog/upload/main/icons" style="color:var(--court);font-weight:800">icons folder</a>), then
-          <a href="https://github.com/ghotato/JV-Catalog/edit/main/catalog.json" style="color:var(--court);font-weight:800">add your entry</a>.
-          click propose on each and it comes to us for review.</p></div>
+        <p>one drag, one click:
+          <a href="https://github.com/ghotato/JV-Catalog/upload/main/mods" style="color:var(--court);font-weight:800">open the mods folder</a>
+          and drop in your <b>&lt;id&gt;.pck</b>, your <b>&lt;id&gt;.json</b>, and an
+          <b>&lt;id&gt;.png</b> if you made an icon, all at once. hit propose
+          changes and it comes to us for review. no git, no second page.</p></div>
     </div>
   </section>
 
@@ -177,19 +176,17 @@ p.lead { font-weight: 600; font-size: 15px; color: var(--body); line-height: 1.5
     <div class="card">
       <p style="font-family:monospace;font-size:12.5px;line-height:1.7;background:var(--hover);border-radius:8px;padding:12px 14px">
 {<br>
-&nbsp;&nbsp;"id": "your-mod-id",<br>
 &nbsp;&nbsp;"kind": "addon",<br>
 &nbsp;&nbsp;"name": "Your Mod",<br>
 &nbsp;&nbsp;"version": "1.0.0",<br>
 &nbsp;&nbsp;"author": "your-name",<br>
-&nbsp;&nbsp;"description": "one line on what it does",<br>
-&nbsp;&nbsp;"url": "https://.../your-mod-id.pck",<br>
-&nbsp;&nbsp;"icon": "https://.../icon.png"<br>
+&nbsp;&nbsp;"description": "one line on what it does"<br>
 }</p>
-      <p style="margin-top:10px">once approved, every JV+ manager lists your mod with a toggle, and your
-        tag shows on lobby rows for players who do not even have it installed.
-        <b>icon</b> is optional; without it the manager shows your initials on a
-        colored tile.</p>
+      <p style="margin-top:10px">this is the <b>&lt;id&gt;.json</b> from step 4. everything else is by
+        filename: the pck and the icon carry your mod id, so the json never
+        needs a url in it. once approved, every JV+ manager lists your mod
+        with a toggle, and your tag shows on lobby rows for players who do
+        not even have it installed.</p>
     </div>
   </section>
 
