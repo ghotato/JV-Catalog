@@ -1,0 +1,7 @@
+{
+  "kind": "addon",
+  "name": "Tag Rally",
+  "version": "1.0.0",
+  "author": "ghotato",
+  "description": "get hit and you join the other team. empty their side to win the point."
+}
