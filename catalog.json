@@ -1,0 +1,66 @@
+[
+  {
+    "id": "dodgeball",
+    "kind": "addon",
+    "name": "Dodgeball",
+    "version": "1.4.0",
+    "author": "ghotato",
+    "description": "catch the ball or lose the point \u2014 throw to knock the other side out.",
+    "url": "https://raw.githubusercontent.com/ghotato/JV-Plus/main/mods/dodgeball.pck",
+    "icon": "https://raw.githubusercontent.com/ghotato/JV-Plus/main/icons/dodgeball-mod-icon.png"
+  },
+  {
+    "id": "moon-ball",
+    "kind": "addon",
+    "name": "Moon Ball",
+    "version": "1.4.0",
+    "author": "ghotato",
+    "description": "low-gravity ball \u2014 floaty arcs and slow drops.",
+    "url": "https://raw.githubusercontent.com/ghotato/JV-Plus/main/mods/moon-ball.pck"
+  },
+  {
+    "id": "moon-players",
+    "kind": "addon",
+    "name": "Moon Players",
+    "version": "1.4.0",
+    "author": "ghotato",
+    "description": "low-gravity players too \u2014 jump higher, hang longer.",
+    "url": "https://raw.githubusercontent.com/ghotato/JV-Plus/main/mods/moon-players.pck"
+  },
+  {
+    "id": "curve-ball",
+    "kind": "addon",
+    "name": "Curve Ball",
+    "version": "1.4.0",
+    "author": "ghotato",
+    "description": "the ball curves mid-flight \u2014 serves and spikes bend.",
+    "url": "https://raw.githubusercontent.com/ghotato/JV-Plus/main/mods/curve-ball.pck"
+  },
+  {
+    "id": "power-spikes",
+    "kind": "addon",
+    "name": "Power Spikes",
+    "version": "1.4.0",
+    "author": "ghotato",
+    "description": "charged spikes hit harder and faster.",
+    "url": "https://raw.githubusercontent.com/ghotato/JV-Plus/main/mods/power-spikes.pck"
+  },
+  {
+    "id": "high-net",
+    "kind": "addon",
+    "name": "High Net",
+    "version": "1.4.0",
+    "author": "ghotato",
+    "description": "a taller net \u2014 different angles, different game.",
+    "url": "https://raw.githubusercontent.com/ghotato/JV-Plus/main/mods/high-net.pck"
+  },
+  {
+    "id": "jvplus",
+    "kind": "jvplus",
+    "name": "JV+ Boot Pack",
+    "version": "4.0.0",
+    "author": "ghotato",
+    "description": "the JV+ boot pack \u2014 modded lobbies + the mod loader. fetched automatically when you play with mods.",
+    "url": "https://raw.githubusercontent.com/ghotato/JV-Plus/main/mods/jvplus.pck"
+  }
+]
