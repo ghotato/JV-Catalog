@@ -198,7 +198,8 @@ p.lead { font-weight: 600; font-size: 15px; color: var(--body); line-height: 1.5
     var files = {};
     tree.tree.forEach(function(e) { files[e.path] = true; });
     var jsons = tree.tree.filter(function(e) {
-      return e.path.startsWith("mods/") && e.path.split("/").length === 3 && e.path.endsWith(".json");
+      return e.path.startsWith("mods/") && e.path.split("/").length === 3
+        && e.path.endsWith(".json") && e.path.split("/")[1] !== "jvplus";
     }).map(function(e) { return e.path; });
     var box = document.querySelector(".mods");
     box.innerHTML = "";
@@ -211,7 +212,7 @@ p.lead { font-weight: 600; font-size: 15px; color: var(--body); line-height: 1.5
           var hasIcon = files["mods/" + id + "/" + id + ".png"];
           var pico = hasIcon
             ? '<div class="pico"><img src="https://raw.githubusercontent.com/ghotato/JV-Catalog/main/mods/' + id + '/' + id + '.png" alt=""></div>'
-            : '<div class="pico" style="background:' + colors[i % 4] + '">' + j.name.slice(0, 3).toUpperCase() + "</div>";
+            : '<div class="pico" style="background:' + colors[i % 4] + '">' + (j.name.split(' ').length >= 2 ? (j.name.split(' ')[0][0] + j.name.split(' ')[1][0]) : j.name.slice(0, 2)).toUpperCase() + "</div>";
           var el = document.createElement("div");
           el.className = "mod";
           el.innerHTML = pico + "<div><h3>" + j.name + "</h3>" +
