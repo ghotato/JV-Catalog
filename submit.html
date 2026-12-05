@@ -102,7 +102,7 @@ p.lead { font-weight: 600; font-size: 15px; color: var(--body); line-height: 1.5
     <p class="lead">one drag, one click, no git. your mod, its json and its
       icon go to the same folder in the same upload:</p>
     <div class="dl">
-      <a class="main" href="https://github.com/ghotato/JV-Catalog/upload/main/mods">open the mods folder</a>
+      <a class="main" href="https://github.com/ghotato/JV-Catalog/upload/main/mods">submit your mod</a>
     </div>
     <div class="cards" style="margin-top:14px">
       <div class="card">
@@ -123,8 +123,13 @@ p.lead { font-weight: 600; font-size: 15px; color: var(--body); line-height: 1.5
 &nbsp;&nbsp;"author": "your-name",<br>
 &nbsp;&nbsp;"description": "one line on what it does"<br>
 }</p>
-        <p style="margin-top:10px">everything else is by filename: the pck and
-          the icon carry your mod id, so the json never needs a url in it.</p>
+        <p style="margin-top:10px"><b>kind</b> tells the manager what the pck
+          is. <b>"addon"</b> is a normal mod, it gets a row with a toggle in
+          the list. <b>"jvplus"</b> is the boot pack itself, fetched
+          automatically when someone plays with mods, only the jv+ team
+          submits those. every other field is text the manager shows on the
+          card. everything else is by filename: the pck and the icon carry
+          your mod id, so the json never needs a url in it.</p>
       </div>
     </div>
   </section>
