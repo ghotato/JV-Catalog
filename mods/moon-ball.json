@@ -1,0 +1,7 @@
+{
+  "kind": "addon",
+  "name": "Moon Ball",
+  "version": "1.4.0",
+  "author": "ghotato",
+  "description": "low-gravity ball, floaty arcs and slow drops."
+}

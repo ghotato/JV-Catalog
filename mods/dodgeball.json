@@ -1,0 +1,7 @@
+{
+  "kind": "addon",
+  "name": "Dodgeball",
+  "version": "1.4.0",
+  "author": "ghotato",
+  "description": "catch the ball or lose the point, throw to knock the other side out."
+}

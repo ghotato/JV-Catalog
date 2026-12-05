@@ -1,0 +1,7 @@
+{
+  "kind": "addon",
+  "name": "Curve Ball",
+  "version": "1.4.0",
+  "author": "ghotato",
+  "description": "the ball curves mid-flight, serves and spikes bend."
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "jvplus",
+  "name": "JV+ Boot Pack",
+  "version": "4.0.0",
+  "author": "ghotato",
+  "description": "the JV+ boot pack, loader plus modded lobbies. fetched automatically when you play with mods."
+}
